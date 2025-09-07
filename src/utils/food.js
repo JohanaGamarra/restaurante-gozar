@@ -1,18 +1,18 @@
 const food = [
     {
-        id:1,
-        name: 'english breakfast',
-        price: '14.00'
+        id: 1,
+        name: 'Chancho a la caja china',
+        price: 'S/. 22.00'
     },
     {
-        id:2,
-        name: 'spaghetti carbonara',
-        price: '11.00'
+        id: 2,
+        name: 'Chancho al cilindro',
+        price: 'S/. 22.00'
     },
     {
-        id:3,
-        name: 'spicy beef',
-        price: '17.00'
+        id: 3,
+        name: 'Pollo al cilindro',
+        price: 'S/. 17.00'
     }
 ];
 

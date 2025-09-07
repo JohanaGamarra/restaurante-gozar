@@ -14,7 +14,7 @@ function AboutUsSection() {
                 whileInView={{ opacity: 1, x: 0 }}
                 transition={{ duration: 1 }}
             >
-                <img src={AboutSectionImg} className='about-section-img img-fluid mt-5 mt-lg-0 shadow' alt="about us" />
+                <img src={AboutSectionImg} className='about-section-img img-fluid mt-5 mt-lg-0 shadow' alt="nuestro restaurante" />
             </motion.div>
             <motion.div 
                 className="col-lg-6 d-flex flex-column justify-content-center"
@@ -22,11 +22,11 @@ function AboutUsSection() {
                 whileInView={{ opacity: 1, x: 0 }}
                 transition={{ duration: 1 }}
             >
-                <h2 className='text-uppercase fw-bold fs-1 mb-4 mb-lg-5'>About us</h2>
-                <p>Welcome to Korlake Restaurant in London, the perfect experience for special people. Our fancy restaurant will bring your special moments to another level.</p>
-                <p className='mb-4 mb-lg-5'>Our restaurant is situated at 5 minutes walk from train station and shopping center. The location is ideal for a perfect breakfast, a facny lunch or a nice dinner with your family or friends. We can't wait to serve you our delicious dishes!</p>
+                <h2 className='text-uppercase fw-bold fs-1 mb-4 mb-lg-5'>Sobre nosotros</h2>
+                <p>¡Bienvenido a A GOZAR! Somos el lugar perfecto para los amantes del buen sabor y la tradición. Nos especializamos en preparar el mejor pollo y chancho a la caja china y al cilindro, garantizando una carne jugosa y con ese toque ahumado que nos hace únicos.</p>
+                <p className='mb-4 mb-lg-5'>Nuestra pasión es la parrilla, pero también ofrecemos una gran variedad de platos para todos los gustos: desde nuestras deliciosas alitas y salchipapas variadas hasta una amplia carta de bebidas. ¡Ven y descubre una experiencia llena de sabor con tus amigos y familia!</p>
                 <Link to='/about'>
-                    <button type='button' className='btn btn-dark btn-lg rounded-0 text-capitalize shadow'>More about us</button>
+                    <button type='button' className='btn btn-dark btn-lg rounded-0 text-capitalize shadow'>Más sobre nosotros</button>
                 </Link>
             </motion.div>
         </div>

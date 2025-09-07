@@ -1,28 +1,18 @@
 const drink = [
     {
         id: 1,
-        name: 'Organic juice',
-        price: '2.60'
+        name: 'Jarra de Limonada',
+        price: 'S/. 17.00'
     },
     {
         id: 2,
-        name: 'Coffee',
-        price: '3.00'
+        name: 'Jarra de Chicha Morada',
+        price: 'S/. 17.00'
     },
     {
         id: 3,
-        name: 'Spirits',
-        price: '5.10'
-    },
-    {
-      id: 4,
-      name: 'Tea',
-      price: '2.20'
-    },
-    {
-      id: 5,
-      name: 'Water',
-      price: '1.49'
+        name: 'Vaso',
+        price: 'S/. 8.00'
     }
 ];
 

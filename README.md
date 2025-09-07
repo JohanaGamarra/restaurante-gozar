@@ -1,9 +1,9 @@
-# Korlake Restaurant
+# AGozar Restaurant
 
 ## Description
 A responsive, multi-page restaurant website created with [React JS](https://react.dev/) and [Bootstrap 5](https://getbootstrap.com/). It includes four main pages—Home, Menu, About, and Contact—plus a collection of six interactive components like image galleries, review displays, and a contact form. Built with scalability in mind, this project highlights modular design principles and is well-suited for restaurant startups and small businesses.
 
-## Visit website: https://korlake-restaurant.com/
+## Visit website: https://AGozar-restaurant.com/
 
 ## Technologies Used
 - [React JS](https://react.dev/) - JavaScript library
@@ -34,7 +34,7 @@ A responsive, multi-page restaurant website created with [React JS](https://reac
 - Clean UI with smooth navigation
 - Semantic HTML and accessibility best practices
 
-<img src="korlake_restaurant.jpg" alt="Korlake Restaurant" />
+<img src="AGozar_restaurant.jpg" alt="AGozar Restaurant" />
 
 ## Installation
 ```bash

@@ -6,30 +6,30 @@ import Person4Img from './images/person4-img.jpg';
 const reviews = [
     {
         id: 1,
-        description: 'This restaurant has the best food in London and I recommend it.',
+        description: 'El mejor chancho a la caja china que he probado en mi vida. La piel estaba perfectamente crocante y la carne súper jugosa. ¡Totalmente recomendado!',
         img: [Person1Img],
-        name: 'John Mike',
+        name: 'Carlos Mendoza',
         initialMotion: '-300px'
     },
     {
         id: 2,
-        description: 'I ate at Korlake Restaurant last week and I really enjoyed it.',
+        description: 'Vine por el pollo al cilindro y no me decepcionó. El sabor ahumado es increíble. Un lugar que definitivamente vale la pena visitar.',
         img: [Person2Img],
-        name: 'Maria Cruz',
+        name: 'Ana García',
         initialMotion: '350px'
     },
     {
         id: 3,
-        description: 'A friend recommended this restaurant to me and I am really glad I came and ate here.',
+        description: 'Las salchipapas de este lugar son de otro nivel. Probé la SalchiGozar y me encantó la combinación de sabores. Volveré por más.',
         img: [Person3Img],
-        name: 'Anna Gold',
+        name: 'Luis Torres',
         initialMotion: '-300px'
     },
     {
         id: 4,
-        description: 'Very nice restaurant, very good food and the staff is very professional.',
+        description: 'El ambiente es genial y la atención es excelente. Pedimos el costillar BBQ y fue una delicia. ¡A GOZAR se ha convertido en mi restaurante favorito!',
         img: [Person4Img],
-        name: 'Nick Burn',
+        name: 'Sofía Ramirez',
         initialMotion: '350px'
     }
 ];
